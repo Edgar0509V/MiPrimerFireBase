@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "272029624471",
+    "project_id": "miprimerfirebase-737df",
+    "storage_bucket": "miprimerfirebase-737df.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:272029624471:android:7911c64a3165065f11a1d2",
+        "android_client_info": {
+          "package_name": "com.example.miprimerfirebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCXMKD4rFPnzH0upC9VmyBnmdleBgiEUWg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
